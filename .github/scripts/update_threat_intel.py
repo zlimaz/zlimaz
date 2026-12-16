@@ -89,10 +89,12 @@ def render_section(
     ]
     for entry in kev_items:
         cve = entry["cve"]
-        cve_link = f"[{cve}](https://nvd.nist.gov/vuln/detail/{cve})"
-        target = sanitize_cell(f"{entry['vendor']} — {entry['product']}", 34)
-        vuln = sanitize_cell(entry["name"], 56)
-        lines.append(f"| {cve_link} | {target} | {vuln} | `{entry['date_added']}` |")
+        cve_display = cve.replace("-", "&#8209;")
+        cve_link = f"[{cve_display}](https://nvd.nist.gov/vuln/detail/{cve})"
+        target = sanitize_cell(f"{entry['vendor']} — {entry['product']}", 28)
+        vuln = sanitize_cell(entry["name"], 44)
+        date_display = entry["date_added"].replace("-", "&#8209;")
+        lines.append(f"| {cve_link} | {target} | {vuln} | `{date_display}` |")
 
     if advisories:
         lines.append("")

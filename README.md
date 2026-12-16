@@ -10,16 +10,16 @@
 
 <div align="center">
   <a href="https://zlimaz.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00bfbf" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=00bfbf" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/miguelarthur/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
   <a href="https://instagram.com/zlimaz.tech" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
   </a>
   <a href="mailto:miguelarthur.tech@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00bfbf" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=00bfbf" alt="Email" />
   </a>
 </div>
 
@@ -39,10 +39,10 @@
 
 | Domain / Área | Technologies / Tecnologias |
 | :--- | :--- |
-| 🛡️ **Security & Blue Team** | ![Wazuh](https://img.shields.io/badge/Wazuh-0d1117?style=for-the-badge&logo=wazuh&logoColor=00bfbf) ![Splunk](https://img.shields.io/badge/Splunk-0d1117?style=for-the-badge&logo=splunk&logoColor=65A637) ![ISO 27002](https://img.shields.io/badge/ISO%2027002-0d1117?style=for-the-badge&logo=iso&logoColor=ffffff) ![Zero-Trust](https://img.shields.io/badge/Zero--Trust-0d1117?style=for-the-badge&labelColor=004d4d) ![SAST & SCA](https://img.shields.io/badge/SAST%20%26%20SCA-0d1117?style=for-the-badge&labelColor=004d4d) |
-| ☸️ **DevSecOps & Cloud** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1117?style=for-the-badge&logo=kubernetes&logoColor=326CE5) ![RKE2](https://img.shields.io/badge/RKE2-0d1117?style=for-the-badge&logo=kubernetes&logoColor=00bfbf) ![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624) ![Bash](https://img.shields.io/badge/Bash-0d1117?style=for-the-badge&logo=gnubash&logoColor=ffffff) |
-| ⚡ **Full Stack & Data** | ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6) ![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=ffffff) ![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![Vue.js](https://img.shields.io/badge/Vue.js-0d1117?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D) |
-| 🗄️ **Databases & QA** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E) ![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1) ![Jest](https://img.shields.io/badge/Jest-0d1117?style=for-the-badge&logo=jest&logoColor=C21325) ![Cypress](https://img.shields.io/badge/Cypress-0d1117?style=for-the-badge&logo=cypress&logoColor=00bfbf) |
+| 🛡️ **Security & Blue Team** | ![Wazuh](https://img.shields.io/badge/Wazuh-161b22?style=for-the-badge&logo=wazuh&logoColor=00bfbf) ![Splunk](https://img.shields.io/badge/Splunk-161b22?style=for-the-badge&logo=splunk&logoColor=65A637) ![ISO 27002](https://img.shields.io/badge/ISO%2027002-161b22?style=for-the-badge&logo=iso&logoColor=ffffff) ![Zero-Trust](https://img.shields.io/badge/Zero--Trust-161b22?style=for-the-badge&labelColor=004d4d) ![SAST & SCA](https://img.shields.io/badge/SAST%20%26%20SCA-161b22?style=for-the-badge&labelColor=004d4d) |
+| ☸️ **DevSecOps & Cloud** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-161b22?style=for-the-badge&logo=kubernetes&logoColor=326CE5) ![RKE2](https://img.shields.io/badge/RKE2-161b22?style=for-the-badge&logo=kubernetes&logoColor=00bfbf) ![Docker](https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161b22?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![Linux](https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624) ![Bash](https://img.shields.io/badge/Bash-161b22?style=for-the-badge&logo=gnubash&logoColor=ffffff) |
+| ⚡ **Full Stack & Data** | ![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=ffffff) ![React](https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![Vue.js](https://img.shields.io/badge/Vue.js-161b22?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D) |
+| 🗄️ **Databases & QA** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=for-the-badge&logo=supabase&logoColor=3ECF8E) ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=4479A1) ![Jest](https://img.shields.io/badge/Jest-161b22?style=for-the-badge&logo=jest&logoColor=C21325) ![Cypress](https://img.shields.io/badge/Cypress-161b22?style=for-the-badge&logo=cypress&logoColor=00bfbf) |
 
 </div>
 
@@ -75,15 +75,15 @@
 ### 📡 Live Threat Intel Feed *(Daily Automated Sync)*
 
 <!-- THREAT-INTEL:START -->
-> 🕒 **Auto-synced / Atualizado em:** `2026-12-16 19:19 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
+> 🕒 **Auto-synced / Atualizado em:** `2026-12-16 19:23 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 
 | CVE | Vendor / Product | Vulnerability | Added |
 | :--- | :--- | :--- | :---: |
-| [CVE-2026-86934](https://nvd.nist.gov/vuln/detail/CVE-2026-86934) | Claris — FileMaker Server | Claris FileMaker Server Authorization Bypass Through Us… | `2026-12-16` |
-| [CVE-2026-58073](https://nvd.nist.gov/vuln/detail/CVE-2026-58073) | Veeam — Service Provider Console | Veeam Service Provider Console Authentication Bypass Us… | `2026-12-16` |
-| [CVE-2026-58072](https://nvd.nist.gov/vuln/detail/CVE-2026-58072) | Veeam — Service Provider Console | Veeam Service Provider Console Path Traversal Vulnerabi… | `2026-12-16` |
-| [CVE-2026-41225](https://nvd.nist.gov/vuln/detail/CVE-2026-41225) | F5 — BIG-IP | F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability | `2026-12-16` |
-| [CVE-2026-142383](https://nvd.nist.gov/vuln/detail/CVE-2026-142383) | Fortinet — FortiWeb | Fortinet FortiWeb Path Traversal Vulnerability | `2026-12-16` |
+| [CVE&#8209;2026&#8209;86934](https://nvd.nist.gov/vuln/detail/CVE-2026-86934) | Claris — FileMaker Server | Claris FileMaker Server Authorization Bypas… | `2026&#8209;12&#8209;16` |
+| [CVE&#8209;2026&#8209;58073](https://nvd.nist.gov/vuln/detail/CVE-2026-58073) | Veeam — Service Provider Co… | Veeam Service Provider Console Authenticati… | `2026&#8209;12&#8209;16` |
+| [CVE&#8209;2026&#8209;58072](https://nvd.nist.gov/vuln/detail/CVE-2026-58072) | Veeam — Service Provider Co… | Veeam Service Provider Console Path Travers… | `2026&#8209;12&#8209;16` |
+| [CVE&#8209;2026&#8209;41225](https://nvd.nist.gov/vuln/detail/CVE-2026-41225) | F5 — BIG-IP | F5 BIG-IP Incorrect Use of Privileged APIs… | `2026&#8209;12&#8209;16` |
+| [CVE&#8209;2026&#8209;142383](https://nvd.nist.gov/vuln/detail/CVE-2026-142383) | Fortinet — FortiWeb | Fortinet FortiWeb Path Traversal Vulnerabil… | `2026&#8209;12&#8209;16` |
 
 **Latest CISA Advisories / Últimos Alertas:**
 - [Siemens Polarion](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08)

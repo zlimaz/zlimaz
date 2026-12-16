@@ -1,0 +1,42 @@
+name: Update Threat Intel Feed
+
+on:
+  schedule:
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/update_threat_intel.py"
+      - ".github/workflows/threat-intel.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch CISA KEV & Advisories
+        run: python3 .github/scripts/update_threat_intel.py
+
+      - name: Commit updated feed
+        run: |
+          git config user.name "MIGUEL ARTHUR"
+          git config user.email "98031566+zlimaz@users.noreply.github.com"
+          git add README.md data/threat_intel.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(intel): sync daily CISA KEV & advisories"
+          git push

@@ -1,0 +1,67 @@
+{
+  "updated_utc": "2026-12-16 19:19 UTC",
+  "kev": [
+    {
+      "cve": "CVE-2026-86934",
+      "vendor": "Claris",
+      "product": "FileMaker Server",
+      "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19"
+    },
+    {
+      "cve": "CVE-2026-58073",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19"
+    },
+    {
+      "cve": "CVE-2026-58072",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19"
+    },
+    {
+      "cve": "CVE-2026-41225",
+      "vendor": "F5",
+      "product": "BIG-IP",
+      "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19"
+    },
+    {
+      "cve": "CVE-2026-142383",
+      "vendor": "Fortinet",
+      "product": "FortiWeb",
+      "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19"
+    }
+  ],
+  "advisories": [
+    {
+      "title": "Siemens Polarion",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+      "pub_date": "Tue, 15 Dec 26 12:00:00 +0000"
+    },
+    {
+      "title": "Siemens COMOS",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+      "pub_date": "Tue, 15 Dec 26 12:00:00 +0000"
+    },
+    {
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+      "pub_date": "Tue, 15 Dec 26 12:00:00 +0000"
+    },
+    {
+      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+      "pub_date": "Tue, 15 Dec 26 12:00:00 +0000"
+    }
+  ]
+}

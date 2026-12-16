@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16 19:23 UTC",
+  "updated_utc": "2026-12-16 23:38 UTC",
   "kev": [
     {
       "cve": "CVE-2026-86934",
@@ -34,15 +34,20 @@
       "due_date": "2026-12-19"
     },
     {
-      "cve": "CVE-2026-142383",
-      "vendor": "Fortinet",
-      "product": "FortiWeb",
-      "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+      "cve": "CVE-2026-145705",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
       "date_added": "2026-12-16",
       "due_date": "2026-12-19"
     }
   ],
   "advisories": [
+    {
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "pub_date": "Wed, 16 Dec 26 12:00:00 +0000"
+    },
     {
       "title": "Siemens Polarion",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
@@ -56,11 +61,6 @@
     {
       "title": "Siemens WIBU CodeMeter Runtime",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-      "pub_date": "Tue, 15 Dec 26 12:00:00 +0000"
-    },
-    {
-      "title": "Schneider Electric PowerLogic Engineering Suite",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
       "pub_date": "Tue, 15 Dec 26 12:00:00 +0000"
     }
   ]

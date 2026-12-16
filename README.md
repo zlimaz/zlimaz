@@ -32,7 +32,7 @@
 
 | 🇺🇸 English | 🇧🇷 Português |
 | :--- | :--- |
-| **Software Engineering** undergraduate at **UnB** (Brasília, Brazil) acting as a **Security Analyst (Blue Team)** at **Lab Livre (UnB)** for the government platform *Brasil Participativo*. Experienced in **Threat Modeling** (`STRIDE`, `DREAD`, `PATH`), **DevSecOps CI/CD automation** (SAST, SCA, Safety & secret scanning across 30+ repositories), **Kubernetes RBAC & secrets auditing**, and active defense deploying **Wazuh SIEM/XDR** (FIM & SCA) natively on **RKE2** nodes. Background also spans full **SDLC** software/game engineering (**BRISA**, 540h) and **LGPD / Data Governance** (**Zenit Aerospace**). | Graduando em **Engenharia de Software** na **UnB** (Brasília-DF) e **Analista de Segurança (Blue Team)** no **Lab Livre (UnB)** pelo projeto governamental *Brasil Participativo*. Atuação prática em **Modelagem de Ameaças** (`STRIDE`, `DREAD`, `PATH`), **automação DevSecOps em CI/CD** (SAST, SCA, Safety e detecção de segredos em +30 repositórios), auditoria de **Kubernetes (RBAC e segredos)** e defesa ativa com **Wazuh SIEM/XDR** (FIM e SCA) nativo nos nós **RKE2**. Também possui vivência em ciclo completo **SDLC** (**BRISA**, 540h) e **Governança / LGPD** (**Zenit Aerospace**). |
+| **Software Engineering** undergraduate at **UnB** (Brasília, Brazil) with hands-on experience across **SOC L1 / Blue Team**, **DevSecOps**, and **Security Engineering**—working on **Wazuh SIEM/XDR** in **Kubernetes (RKE2)**, CI/CD security pipelines, threat modeling, and Full Stack development. Earlier background in **SDLC / C#** (**BRISA**) and **LGPD governance** (**Zenit Aerospace**). | Graduando em **Engenharia de Software** na **UnB** (Brasília-DF) com atuação prática integrada em **SOC N1 / Blue Team**, **DevSecOps** e **Engenharia de Segurança** — trabalhando com **Wazuh SIEM/XDR** em **Kubernetes (RKE2)**, pipelines CI/CD seguros, modelagem de ameaças e desenvolvimento Full Stack. Experiência prévia em **SDLC / C#** (**BRISA**) e **governança / LGPD** (**Zenit Aerospace**). |
 
 ---
 
@@ -65,13 +65,13 @@
 
 ### 🚀 Featured Work / Projetos em Destaque
 
-- 🛡️ **Wazuh SIEM/XDR in RKE2 Cluster — Lab Livre (UnB)** *(Blue Team / Active Defense)*
-  Native Wazuh manager & agent deployment on **Kubernetes (RKE2)** with RBAC auditing, File Integrity Monitoring (FIM), and Security Configuration Assessment (SCA).
-  *Implantação nativa de agente e manager Wazuh em nós RKE2 com auditoria RBAC, monitoramento de integridade (FIM) e SCA direto no hospedeiro.*
+- 🛡️ **Wazuh SIEM/XDR in RKE2 Cluster — Brasil Participativo** *(Security Engineering / Blue Team)*
+  Deployment of Wazuh manager & agents on **Kubernetes (RKE2)** with RBAC auditing, File Integrity Monitoring (FIM), and Security Configuration Assessment (SCA).
+  *Implantação de agente e manager Wazuh em RKE2 com auditoria RBAC, monitoramento de integridade (FIM) e SCA nos nós.*
 
-- 🔐 **DevSecOps CI/CD Pipelines — Brasil Participativo** *(+30 Active Repositories)*
-  Threat modeling (`STRIDE`, `DREAD`, `PATH`) and automated CI/CD security gates integrating **SAST**, **SCA**, **Safety**, and secret detection at scale.
-  *Modelagem de ameaças e esteiras CI/CD seguras com varredura estática (SAST), dependências (SCA/Safety) e detecção de segredos em +30 repositórios.*
+- 🔐 **DevSecOps CI/CD Pipelines — Brasil Participativo** *(+30 Repositories)*
+  Threat modeling and automated CI/CD security gates integrating **SAST**, **SCA**, and secret detection across active repositories.
+  *Modelagem de ameaças e pipelines CI/CD seguros com varredura estática (SAST), análise de dependências (SCA) e detecção de segredos.*
 
 - 🧩 **[SecConvert](https://github.com/zlimaz/SecConvert)** — *Zero-Trust InfoSec Browser Extension (Manifest V3)*
   100% offline, client-side document converter, metadata stripper (EXIF/PDF), deep PDF sanitizer, and SHA-256/SHA-1 integrity checker.

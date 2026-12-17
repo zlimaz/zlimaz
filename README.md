@@ -28,7 +28,7 @@
 
 <br />
 
-### 🧭 About / Sobre
+###  About / Sobre
 
 | 🇺🇸 English | 🇧🇷 Português |
 | :--- | :--- |
@@ -36,7 +36,7 @@
 
 ---
 
-### 🏆 Certifications & Credentials / Certificações
+###  Certifications & Credentials / Certificações
 
 | Issuer / Emissor | Credential / Certificação | Focus / Área |
 | :--- | :--- | :--- |
@@ -48,52 +48,52 @@
 
 ---
 
-### 🛠️ Core Stack / Stack Principal
+###  Core Stack / Stack Principal
 
 <div align="center">
 
 | Domain / Área | Technologies / Tecnologias |
 | :--- | :--- |
-| 🛡️ **Security & Blue Team** | ![Wazuh](https://img.shields.io/badge/Wazuh%20SIEM%2FXDR-161b22?style=for-the-badge&logo=wazuh&logoColor=00bfbf) ![Splunk](https://img.shields.io/badge/Splunk-161b22?style=for-the-badge&logo=splunk&logoColor=65A637) ![Qualys EDR](https://img.shields.io/badge/Qualys%20EDR-161b22?style=for-the-badge&labelColor=004d4d) ![ISO 27001/27002](https://img.shields.io/badge/ISO%2027001%2F27002-161b22?style=for-the-badge&logo=iso&logoColor=ffffff) ![STRIDE / DREAD](https://img.shields.io/badge/STRIDE%20%E2%80%A2%20DREAD%20%E2%80%A2%20PATH-161b22?style=for-the-badge&labelColor=004d4d) ![Zero-Trust](https://img.shields.io/badge/Zero--Trust-161b22?style=for-the-badge&labelColor=004d4d) |
-| ☸️ **DevSecOps & Infra** | ![Kubernetes](https://img.shields.io/badge/Kubernetes%20%26%20RBAC-161b22?style=for-the-badge&logo=kubernetes&logoColor=326CE5) ![RKE2](https://img.shields.io/badge/RKE2-161b22?style=for-the-badge&logo=kubernetes&logoColor=00bfbf) ![Docker](https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161b22?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![GitLab CI](https://img.shields.io/badge/GitLab-161b22?style=for-the-badge&logo=gitlab&logoColor=FC6D26) ![Linux](https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624) ![Bash](https://img.shields.io/badge/Bash-161b22?style=for-the-badge&logo=gnubash&logoColor=ffffff) |
-| ⚡ **Full Stack** | ![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=ffffff) ![React](https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js%20%2F%20Express-161b22?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![Vue.js](https://img.shields.io/badge/Vue.js-161b22?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D) |
-| 🗄️ **Data & Quality** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=for-the-badge&logo=mongodb&logoColor=47A248) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=for-the-badge&logo=supabase&logoColor=3ECF8E) ![Airflow](https://img.shields.io/badge/Airflow-161b22?style=for-the-badge&logo=apacheairflow&logoColor=017CEE) ![MinIO](https://img.shields.io/badge/MinIO-161b22?style=for-the-badge&logo=minio&logoColor=C72E49) ![Jest](https://img.shields.io/badge/Jest-161b22?style=for-the-badge&logo=jest&logoColor=C21325) ![Cypress](https://img.shields.io/badge/Cypress-161b22?style=for-the-badge&logo=cypress&logoColor=00bfbf) |
+|  **Security & Blue Team** | ![Wazuh](https://img.shields.io/badge/Wazuh%20SIEM%2FXDR-161b22?style=for-the-badge&logo=wazuh&logoColor=00bfbf) ![Splunk](https://img.shields.io/badge/Splunk-161b22?style=for-the-badge&logo=splunk&logoColor=65A637) ![Qualys EDR](https://img.shields.io/badge/Qualys%20EDR-161b22?style=for-the-badge&labelColor=004d4d) ![ISO 27001/27002](https://img.shields.io/badge/ISO%2027001%2F27002-161b22?style=for-the-badge&logo=iso&logoColor=ffffff) ![STRIDE / DREAD](https://img.shields.io/badge/STRIDE%20%E2%80%A2%20DREAD%20%E2%80%A2%20PATH-161b22?style=for-the-badge&labelColor=004d4d) ![Zero-Trust](https://img.shields.io/badge/Zero--Trust-161b22?style=for-the-badge&labelColor=004d4d) |
+|  **DevSecOps & Infra** | ![Kubernetes](https://img.shields.io/badge/Kubernetes%20%26%20RBAC-161b22?style=for-the-badge&logo=kubernetes&logoColor=326CE5) ![RKE2](https://img.shields.io/badge/RKE2-161b22?style=for-the-badge&logo=kubernetes&logoColor=00bfbf) ![Docker](https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161b22?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![GitLab CI](https://img.shields.io/badge/GitLab-161b22?style=for-the-badge&logo=gitlab&logoColor=FC6D26) ![Linux](https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624) ![Bash](https://img.shields.io/badge/Bash-161b22?style=for-the-badge&logo=gnubash&logoColor=ffffff) |
+|  **Full Stack** | ![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=ffffff) ![React](https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js%20%2F%20Express-161b22?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![Vue.js](https://img.shields.io/badge/Vue.js-161b22?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D) |
+|  **Data & Quality** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=for-the-badge&logo=mongodb&logoColor=47A248) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=for-the-badge&logo=supabase&logoColor=3ECF8E) ![Airflow](https://img.shields.io/badge/Airflow-161b22?style=for-the-badge&logo=apacheairflow&logoColor=017CEE) ![MinIO](https://img.shields.io/badge/MinIO-161b22?style=for-the-badge&logo=minio&logoColor=C72E49) ![Jest](https://img.shields.io/badge/Jest-161b22?style=for-the-badge&logo=jest&logoColor=C21325) ![Cypress](https://img.shields.io/badge/Cypress-161b22?style=for-the-badge&logo=cypress&logoColor=00bfbf) |
 
 </div>
 
 ---
 
-### 🚀 Featured Work / Projetos em Destaque
+###  Featured Work / Projetos em Destaque
 
-- 🛡️ **Wazuh SIEM/XDR in RKE2 Cluster — Brasil Participativo** *(Security Engineering / Blue Team)*
+-  **Wazuh SIEM/XDR in RKE2 Cluster — Brasil Participativo** *(Security Engineering / Blue Team)*
   Deployment of Wazuh manager & agents on **Kubernetes (RKE2)** with RBAC auditing, File Integrity Monitoring (FIM), and Security Configuration Assessment (SCA).
   *Implantação de agente e manager Wazuh em RKE2 com auditoria RBAC, monitoramento de integridade (FIM) e SCA nos nós.*
 
-- 🔐 **DevSecOps CI/CD Pipelines — Brasil Participativo** *(+30 Repositories)*
+-  **DevSecOps CI/CD Pipelines — Brasil Participativo** *(+30 Repositories)*
   Threat modeling and automated CI/CD security gates integrating **SAST**, **SCA**, and secret detection across active repositories.
   *Modelagem de ameaças e pipelines CI/CD seguros com varredura estática (SAST), análise de dependências (SCA) e detecção de segredos.*
 
-- 🧩 **[SecConvert](https://github.com/zlimaz/SecConvert)** — *Zero-Trust InfoSec Browser Extension (Manifest V3)*
+-  **[SecConvert](https://github.com/zlimaz/SecConvert)** — *Zero-Trust InfoSec Browser Extension (Manifest V3)*
   100% offline, client-side document converter, metadata stripper (EXIF/PDF), deep PDF sanitizer, and SHA-256/SHA-1 integrity checker.
   *Extensão Zero-Trust 100% offline para conversão, remoção de metadados, sanitização profunda de PDFs e verificação de hashes.*
 
-- 🏛️ **[Sentinel Prime GoV](https://github.com/zlimaz/Sentinel_Prime_GoV)** & **[CEAP Data Warehouse](https://github.com/zlimaz/ceap-data-warehouse)**
+-  **[Sentinel Prime GoV](https://github.com/zlimaz/Sentinel_Prime_GoV)** & **[CEAP Data Warehouse](https://github.com/zlimaz/ceap-data-warehouse)**
   Automated civic transparency bot (Python + Supabase + GitHub Actions) and Medallion / Star Schema ETL pipeline auditing public spending.
   *Bot automatizado de transparência pública e Data Warehouse em Arquitetura Medalhão / Star Schema para auditoria de gastos parlamentares.*
 
-- 🎓 **[AcheiUnB](https://github.com/unb-mds/2024-2-AcheiUnB)** *(42★)*
+-  **[AcheiUnB](https://github.com/unb-mds/2024-2-AcheiUnB)** *(42★)*
   Lost-and-found web platform built for University of Brasília (UnB) students.
   *Plataforma web para registro e recuperação de itens perdidos na UnB.*
 
 ---
 
-### 📡 Live Threat Intel Feed *(Daily Automated Sync)*
+###  Live Threat Intel Feed *(Daily Automated Sync)*
 
 > 🇺🇸 Automated daily Blue Team monitor fetching actively exploited vulnerabilities (**CISA KEV**) and official security advisories.
 > 🇧🇷 *Monitor diário automatizado via GitHub Actions que consulta falhas ativamente exploradas (**CISA KEV**) e alertas oficiais de segurança.*
 
 <!-- THREAT-INTEL:START -->
-> 🕒 **Auto-synced / Atualizado em:** `2026-12-16 23:53 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
+>  **Auto-synced / Atualizado em:** `2026-12-16 23:53 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 
 | CVE | Vendor / Product | Vulnerability | Added |
 | :--- | :--- | :--- | :---: |
@@ -112,7 +112,7 @@
 
 ---
 
-### 📊 GitHub Telemetry & Activity
+###  GitHub Telemetry & Activity
 
 <div align="center">
   <picture>

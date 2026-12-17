@@ -93,7 +93,7 @@
 > 🇧🇷 *Monitor diário automatizado via GitHub Actions que consulta falhas ativamente exploradas (**CISA KEV**) e alertas oficiais de segurança.*
 
 <!-- THREAT-INTEL:START -->
->  **Auto-synced / Atualizado em:** `2026-12-16 23:53 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
+> 🕒 **Auto-synced / Atualizado em:** `2026-12-17 18:08 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 
 | CVE | Vendor / Product | Vulnerability | Added |
 | :--- | :--- | :--- | :---: |
@@ -104,10 +104,10 @@
 | [CVE&#8209;2026&#8209;145705](https://nvd.nist.gov/vuln/detail/CVE-2026-145705) | Microsoft — Windows | Microsoft Windows Out-of-bounds Read Vulner… | `2026&#8209;12&#8209;16` |
 
 **Latest CISA Advisories / Últimos Alertas:**
-- [CISA Adds 22 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog)
-- [Siemens Polarion](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08)
-- [Siemens COMOS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07)
-- [Siemens WIBU CodeMeter Runtime](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17)
+- [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
+- [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
+- [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
+- [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
 <!-- THREAT-INTEL:END -->
 
 ---

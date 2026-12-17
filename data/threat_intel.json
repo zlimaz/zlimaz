@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16 23:53 UTC",
+  "updated_utc": "2026-12-17 18:08 UTC",
   "kev": [
     {
       "cve": "CVE-2026-86934",
@@ -44,24 +44,24 @@
   ],
   "advisories": [
     {
-      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-      "pub_date": "Wed, 16 Dec 26 12:00:00 +0000"
+      "title": "Inductive Automation Ignition",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "pub_date": "Thu, 17 Dec 26 12:00:00 +0000"
     },
     {
-      "title": "Siemens Polarion",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-      "pub_date": "Tue, 15 Dec 26 12:00:00 +0000"
+      "title": "Lantronix Inc. EDS5000",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "pub_date": "Thu, 17 Dec 26 12:00:00 +0000"
     },
     {
-      "title": "Siemens COMOS",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-      "pub_date": "Tue, 15 Dec 26 12:00:00 +0000"
+      "title": "DPS Telecom NetGuardian832-G5",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "pub_date": "Thu, 17 Dec 26 12:00:00 +0000"
     },
     {
-      "title": "Siemens WIBU CodeMeter Runtime",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-      "pub_date": "Tue, 15 Dec 26 12:00:00 +0000"
+      "title": "Crebri Technologies ERP",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "pub_date": "Thu, 17 Dec 26 12:00:00 +0000"
     }
   ]
 }

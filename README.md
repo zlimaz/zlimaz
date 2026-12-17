@@ -32,7 +32,7 @@
 
 | 🇺🇸 English | 🇧🇷 Português |
 | :--- | :--- |
-| **Software Engineering** undergraduate at **UnB** (Brasília, Brazil) with hands-on experience across **SOC L1 / Blue Team**, **DevSecOps**, and **Security Engineering**—working on **Wazuh SIEM/XDR** in **Kubernetes (RKE2)**, CI/CD security pipelines, threat modeling, and Full Stack development. Earlier background in **SDLC / C#** (**BRISA**) and **LGPD governance** (**Zenit Aerospace**). | Graduando em **Engenharia de Software** na **UnB** (Brasília-DF) com atuação prática integrada em **SOC N1 / Blue Team**, **DevSecOps** e **Engenharia de Segurança** — trabalhando com **Wazuh SIEM/XDR** em **Kubernetes (RKE2)**, pipelines CI/CD seguros, modelagem de ameaças e desenvolvimento Full Stack. Experiência prévia em **SDLC / C#** (**BRISA**) e **governança / LGPD** (**Zenit Aerospace**). |
+| **Software Engineering** undergraduate at **UnB** (Brasília, Brazil) with hands-on experience across **SOC L1 / Blue Team**, **DevSecOps**, and **Security Engineering**—working on **Wazuh SIEM/XDR** in **Kubernetes (RKE2)**, CI/CD security pipelines, threat modeling, and Full Stack development for projects such as *Brasil Participativo*. | Graduando em **Engenharia de Software** na **UnB** (Brasília-DF) com atuação prática integrada em **SOC N1 / Blue Team**, **DevSecOps** e **Engenharia de Segurança** — trabalhando com **Wazuh SIEM/XDR** em **Kubernetes (RKE2)**, pipelines CI/CD seguros, modelagem de ameaças e desenvolvimento Full Stack em projetos como o *Brasil Participativo*. |
 
 ---
 

@@ -1,6 +1,30 @@
 {
-  "updated_utc": "2026-12-17 18:08 UTC",
+  "updated_utc": "2026-12-18 01:51 UTC",
   "kev": [
+    {
+      "cve": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20"
+    },
+    {
+      "cve": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20"
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20"
+    },
     {
       "cve": "CVE-2026-86934",
       "vendor": "Claris",
@@ -14,30 +38,6 @@
       "vendor": "Veeam",
       "product": "Service Provider Console",
       "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19"
-    },
-    {
-      "cve": "CVE-2026-58072",
-      "vendor": "Veeam",
-      "product": "Service Provider Console",
-      "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19"
-    },
-    {
-      "cve": "CVE-2026-41225",
-      "vendor": "F5",
-      "product": "BIG-IP",
-      "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19"
-    },
-    {
-      "cve": "CVE-2026-145705",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
       "date_added": "2026-12-16",
       "due_date": "2026-12-19"
     }

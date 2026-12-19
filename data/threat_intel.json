@@ -1,48 +1,53 @@
 {
-  "updated_utc": "2026-12-18 17:56 UTC",
+  "updated_utc": "2026-12-19 01:46 UTC",
   "kev": [
     {
-      "cve": "CVE-2026-154269",
-      "vendor": "Drupal",
-      "product": "Core",
-      "name": "Drupal Core Missing Authorization Vulnerability",
-      "date_added": "2026-12-17",
-      "due_date": "2026-12-20"
+      "cve": "CVE-2026-155117",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21"
     },
     {
-      "cve": "CVE-2026-151754",
-      "vendor": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "date_added": "2026-12-17",
-      "due_date": "2026-12-20"
+      "cve": "CVE-2026-155112",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21"
     },
     {
-      "cve": "CVE-2026-133146",
-      "vendor": "Ping Identity",
-      "product": "PingAM",
-      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "date_added": "2026-12-17",
-      "due_date": "2026-12-20"
+      "cve": "CVE-2026-155111",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21"
     },
     {
-      "cve": "CVE-2026-86934",
-      "vendor": "Claris",
-      "product": "FileMaker Server",
-      "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19"
+      "cve": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup OS Command Injection Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01"
     },
     {
-      "cve": "CVE-2026-58073",
-      "vendor": "Veeam",
-      "product": "Service Provider Console",
-      "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19"
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01"
     }
   ],
   "advisories": [
+    {
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "pub_date": "Fri, 18 Dec 26 12:00:00 +0000"
+    },
     {
       "title": "Inductive Automation Ignition",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
@@ -56,11 +61,6 @@
     {
       "title": "DPS Telecom NetGuardian832-G5",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-      "pub_date": "Thu, 17 Dec 26 12:00:00 +0000"
-    },
-    {
-      "title": "Crebri Technologies ERP",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
       "pub_date": "Thu, 17 Dec 26 12:00:00 +0000"
     }
   ]

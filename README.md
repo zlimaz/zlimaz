@@ -93,21 +93,21 @@
 > 🇧🇷 *Monitor diário automatizado via GitHub Actions que consulta falhas ativamente exploradas (**CISA KEV**) e alertas oficiais de segurança.*
 
 <!-- THREAT-INTEL:START -->
-> 🕒 **Auto-synced / Atualizado em:** `2026-12-18 17:56 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
+> 🕒 **Auto-synced / Atualizado em:** `2026-12-19 01:46 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 
 | CVE | Vendor / Product | Vulnerability | Added |
 | :--- | :--- | :--- | :---: |
-| [CVE&#8209;2026&#8209;154269](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | Drupal — Core | Drupal Core Missing Authorization Vulnerabi… | `2026&#8209;12&#8209;17` |
-| [CVE&#8209;2026&#8209;151754](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) | Barracuda Networks — Email… | Barracuda Email Security Gateway OS Command… | `2026&#8209;12&#8209;17` |
-| [CVE&#8209;2026&#8209;133146](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | Ping Identity — PingAM | Ping Identity PingAM Incomplete List of Dis… | `2026&#8209;12&#8209;17` |
-| [CVE&#8209;2026&#8209;86934](https://nvd.nist.gov/vuln/detail/CVE-2026-86934) | Claris — FileMaker Server | Claris FileMaker Server Authorization Bypas… | `2026&#8209;12&#8209;16` |
-| [CVE&#8209;2026&#8209;58073](https://nvd.nist.gov/vuln/detail/CVE-2026-58073) | Veeam — Service Provider Co… | Veeam Service Provider Console Authenticati… | `2026&#8209;12&#8209;16` |
+| [CVE&#8209;2026&#8209;155117](https://nvd.nist.gov/vuln/detail/CVE-2026-155117) | Mitel — MiCollab | Mitel MiCollab Untrusted Search Path Vulner… | `2026&#8209;12&#8209;18` |
+| [CVE&#8209;2026&#8209;155112](https://nvd.nist.gov/vuln/detail/CVE-2026-155112) | Mitel — MiCollab | Mitel MiCollab OS Command Injection Vulnera… | `2026&#8209;12&#8209;18` |
+| [CVE&#8209;2026&#8209;155111](https://nvd.nist.gov/vuln/detail/CVE-2026-155111) | Mitel — MiCollab | Mitel MiCollab Initialization of a Resource… | `2026&#8209;12&#8209;18` |
+| [CVE&#8209;2026&#8209;152079](https://nvd.nist.gov/vuln/detail/CVE-2026-152079) | Acronis — Acronis Backup | Acronis Backup OS Command Injection Vulnera… | `2026&#8209;12&#8209;18` |
+| [CVE&#8209;2026&#8209;152070](https://nvd.nist.gov/vuln/detail/CVE-2026-152070) | Acronis — Acronis Backup | Acronis Backup Improper Authorization Vulne… | `2026&#8209;12&#8209;18` |
 
 **Latest CISA Advisories / Últimos Alertas:**
+- [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 - [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
 - [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
 - [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
-- [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
 <!-- THREAT-INTEL:END -->
 
 ---

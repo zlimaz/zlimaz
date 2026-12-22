@@ -1,6 +1,22 @@
 {
-  "updated_utc": "2026-12-22 03:36 UTC",
+  "updated_utc": "2026-12-22 19:44 UTC",
   "kev": [
+    {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25"
+    },
+    {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25"
+    },
     {
       "cve": "CVE-2026-155117",
       "vendor": "Mitel",
@@ -24,22 +40,6 @@
       "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
       "date_added": "2026-12-18",
       "due_date": "2026-12-21"
-    },
-    {
-      "cve": "CVE-2026-152079",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Backup OS Command Injection Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2027-01-01"
-    },
-    {
-      "cve": "CVE-2026-152070",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Backup Improper Authorization Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2027-01-01"
     }
   ],
   "advisories": [

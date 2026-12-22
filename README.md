@@ -93,15 +93,15 @@
 > 🇧🇷 *Monitor diário automatizado via GitHub Actions que consulta falhas ativamente exploradas (**CISA KEV**) e alertas oficiais de segurança.*
 
 <!-- THREAT-INTEL:START -->
-> 🕒 **Auto-synced / Atualizado em:** `2026-12-22 03:36 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
+> 🕒 **Auto-synced / Atualizado em:** `2026-12-22 19:44 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 
 | CVE | Vendor / Product | Vulnerability | Added |
 | :--- | :--- | :--- | :---: |
+| [CVE&#8209;2026&#8209;145459](https://nvd.nist.gov/vuln/detail/CVE-2026-145459) | Apple — iOS and iPadOS | Apple iOS and iPadOS SQL Injection Vulnerab… | `2026&#8209;12&#8209;22` |
+| [CVE&#8209;2026&#8209;138442](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | ServiceNow — ServiceNow AI… | ServiceNow AI Platform Unsafe Reflection Vu… | `2026&#8209;12&#8209;22` |
 | [CVE&#8209;2026&#8209;155117](https://nvd.nist.gov/vuln/detail/CVE-2026-155117) | Mitel — MiCollab | Mitel MiCollab Untrusted Search Path Vulner… | `2026&#8209;12&#8209;18` |
 | [CVE&#8209;2026&#8209;155112](https://nvd.nist.gov/vuln/detail/CVE-2026-155112) | Mitel — MiCollab | Mitel MiCollab OS Command Injection Vulnera… | `2026&#8209;12&#8209;18` |
 | [CVE&#8209;2026&#8209;155111](https://nvd.nist.gov/vuln/detail/CVE-2026-155111) | Mitel — MiCollab | Mitel MiCollab Initialization of a Resource… | `2026&#8209;12&#8209;18` |
-| [CVE&#8209;2026&#8209;152079](https://nvd.nist.gov/vuln/detail/CVE-2026-152079) | Acronis — Acronis Backup | Acronis Backup OS Command Injection Vulnera… | `2026&#8209;12&#8209;18` |
-| [CVE&#8209;2026&#8209;152070](https://nvd.nist.gov/vuln/detail/CVE-2026-152070) | Acronis — Acronis Backup | Acronis Backup Improper Authorization Vulne… | `2026&#8209;12&#8209;18` |
 
 **Latest CISA Advisories / Últimos Alertas:**
 - [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)

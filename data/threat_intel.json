@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22 19:44 UTC",
+  "updated_utc": "2026-12-23 02:59 UTC",
   "kev": [
     {
       "cve": "CVE-2026-145459",
@@ -44,6 +44,11 @@
   ],
   "advisories": [
     {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "pub_date": "Tue, 22 Dec 26 12:00:00 +0000"
+    },
+    {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "pub_date": "Fri, 18 Dec 26 12:00:00 +0000"
@@ -56,11 +61,6 @@
     {
       "title": "Lantronix Inc. EDS5000",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-      "pub_date": "Thu, 17 Dec 26 12:00:00 +0000"
-    },
-    {
-      "title": "DPS Telecom NetGuardian832-G5",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
       "pub_date": "Thu, 17 Dec 26 12:00:00 +0000"
     }
   ]

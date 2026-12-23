@@ -93,7 +93,7 @@
 > 🇧🇷 *Monitor diário automatizado via GitHub Actions que consulta falhas ativamente exploradas (**CISA KEV**) e alertas oficiais de segurança.*
 
 <!-- THREAT-INTEL:START -->
-> 🕒 **Auto-synced / Atualizado em:** `2026-12-22 19:44 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
+> 🕒 **Auto-synced / Atualizado em:** `2026-12-23 02:59 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 
 | CVE | Vendor / Product | Vulnerability | Added |
 | :--- | :--- | :--- | :---: |
@@ -104,10 +104,10 @@
 | [CVE&#8209;2026&#8209;155111](https://nvd.nist.gov/vuln/detail/CVE-2026-155111) | Mitel — MiCollab | Mitel MiCollab Initialization of a Resource… | `2026&#8209;12&#8209;18` |
 
 **Latest CISA Advisories / Últimos Alertas:**
+- [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 - [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 - [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
 - [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
-- [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
 <!-- THREAT-INTEL:END -->
 
 ---

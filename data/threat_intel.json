@@ -1,6 +1,38 @@
 {
-  "updated_utc": "2026-12-23 02:59 UTC",
+  "updated_utc": "2026-12-23 19:23 UTC",
   "kev": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26"
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26"
+    },
     {
       "cve": "CVE-2026-145459",
       "vendor": "Apple",
@@ -8,41 +40,14 @@
       "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
       "date_added": "2026-12-22",
       "due_date": "2026-12-25"
-    },
-    {
-      "cve": "CVE-2026-138442",
-      "vendor": "ServiceNow",
-      "product": "ServiceNow AI Platform",
-      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "date_added": "2026-12-22",
-      "due_date": "2026-12-25"
-    },
-    {
-      "cve": "CVE-2026-155117",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21"
-    },
-    {
-      "cve": "CVE-2026-155112",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21"
-    },
-    {
-      "cve": "CVE-2026-155111",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21"
     }
   ],
   "advisories": [
+    {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "pub_date": "Wed, 23 Dec 26 12:00:00 +0000"
+    },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -56,11 +61,6 @@
     {
       "title": "Inductive Automation Ignition",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-      "pub_date": "Thu, 17 Dec 26 12:00:00 +0000"
-    },
-    {
-      "title": "Lantronix Inc. EDS5000",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
       "pub_date": "Thu, 17 Dec 26 12:00:00 +0000"
     }
   ]

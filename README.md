@@ -93,21 +93,21 @@
 > 🇧🇷 *Monitor diário automatizado via GitHub Actions que consulta falhas ativamente exploradas (**CISA KEV**) e alertas oficiais de segurança.*
 
 <!-- THREAT-INTEL:START -->
-> 🕒 **Auto-synced / Atualizado em:** `2026-12-23 02:59 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
+> 🕒 **Auto-synced / Atualizado em:** `2026-12-23 19:23 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 
 | CVE | Vendor / Product | Vulnerability | Added |
 | :--- | :--- | :--- | :---: |
+| [CVE&#8209;2026&#8209;156442](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) | Quantum — CatDV | Quantum CatDV Server Improper Neutralizatio… | `2026&#8209;12&#8209;23` |
+| [CVE&#8209;2026&#8209;156441](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) | Quantum — CatDV | Quantum CatDV Server Missing Authentication… | `2026&#8209;12&#8209;23` |
+| [CVE&#8209;2026&#8209;144980](https://nvd.nist.gov/vuln/detail/CVE-2026-144980) | Six Apart — Movable Type | Six Apart Movable Type Observable Discrepan… | `2026&#8209;12&#8209;23` |
+| [CVE&#8209;2026&#8209;125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | Six Apart — Movable Type | Six Apart Movable Type OS Command Injection… | `2026&#8209;12&#8209;23` |
 | [CVE&#8209;2026&#8209;145459](https://nvd.nist.gov/vuln/detail/CVE-2026-145459) | Apple — iOS and iPadOS | Apple iOS and iPadOS SQL Injection Vulnerab… | `2026&#8209;12&#8209;22` |
-| [CVE&#8209;2026&#8209;138442](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | ServiceNow — ServiceNow AI… | ServiceNow AI Platform Unsafe Reflection Vu… | `2026&#8209;12&#8209;22` |
-| [CVE&#8209;2026&#8209;155117](https://nvd.nist.gov/vuln/detail/CVE-2026-155117) | Mitel — MiCollab | Mitel MiCollab Untrusted Search Path Vulner… | `2026&#8209;12&#8209;18` |
-| [CVE&#8209;2026&#8209;155112](https://nvd.nist.gov/vuln/detail/CVE-2026-155112) | Mitel — MiCollab | Mitel MiCollab OS Command Injection Vulnera… | `2026&#8209;12&#8209;18` |
-| [CVE&#8209;2026&#8209;155111](https://nvd.nist.gov/vuln/detail/CVE-2026-155111) | Mitel — MiCollab | Mitel MiCollab Initialization of a Resource… | `2026&#8209;12&#8209;18` |
 
 **Latest CISA Advisories / Últimos Alertas:**
+- [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 - [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 - [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 - [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
-- [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
 <!-- THREAT-INTEL:END -->
 
 ---

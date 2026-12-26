@@ -93,7 +93,7 @@
 > 🇧🇷 *Monitor diário automatizado via GitHub Actions que consulta falhas ativamente exploradas (**CISA KEV**) e alertas oficiais de segurança.*
 
 <!-- THREAT-INTEL:START -->
-> 🕒 **Auto-synced / Atualizado em:** `2026-12-25 19:06 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
+> 🕒 **Auto-synced / Atualizado em:** `2026-12-26 02:41 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 
 | CVE | Vendor / Product | Vulnerability | Added |
 | :--- | :--- | :--- | :---: |

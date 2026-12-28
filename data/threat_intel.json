@@ -1,6 +1,30 @@
 {
-  "updated_utc": "2026-12-28 02:29 UTC",
+  "updated_utc": "2026-12-28 23:05 UTC",
   "kev": [
+    {
+      "cve": "CVE-2026-155261",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31"
+    },
+    {
+      "cve": "CVE-2026-152654",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31"
+    },
+    {
+      "cve": "CVE-2026-139968",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Code Injection Vulnerability",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31"
+    },
     {
       "cve": "CVE-2026-156442",
       "vendor": "Quantum",
@@ -16,33 +40,14 @@
       "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
       "date_added": "2026-12-23",
       "due_date": "2026-12-26"
-    },
-    {
-      "cve": "CVE-2026-144980",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26"
-    },
-    {
-      "cve": "CVE-2026-125615",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
-      "date_added": "2026-12-23",
-      "due_date": "2026-12-26"
-    },
-    {
-      "cve": "CVE-2026-145459",
-      "vendor": "Apple",
-      "product": "iOS and iPadOS",
-      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-      "date_added": "2026-12-22",
-      "due_date": "2026-12-25"
     }
   ],
   "advisories": [
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "pub_date": "Mon, 28 Dec 26 12:00:00 +0000"
+    },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -57,11 +62,6 @@
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "pub_date": "Fri, 18 Dec 26 12:00:00 +0000"
-    },
-    {
-      "title": "Inductive Automation Ignition",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-      "pub_date": "Thu, 17 Dec 26 12:00:00 +0000"
     }
   ]
 }

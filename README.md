@@ -93,21 +93,21 @@
 > 🇧🇷 *Monitor diário automatizado via GitHub Actions que consulta falhas ativamente exploradas (**CISA KEV**) e alertas oficiais de segurança.*
 
 <!-- THREAT-INTEL:START -->
-> 🕒 **Auto-synced / Atualizado em:** `2026-12-28 02:29 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
+> 🕒 **Auto-synced / Atualizado em:** `2026-12-28 23:05 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 
 | CVE | Vendor / Product | Vulnerability | Added |
 | :--- | :--- | :--- | :---: |
+| [CVE&#8209;2026&#8209;155261](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | Rocket Software — Rocket Te… | Rocket Software Rocket Terminal Emulator Mi… | `2026&#8209;12&#8209;28` |
+| [CVE&#8209;2026&#8209;152654](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) | SonicWall — SMA1000 Applian… | SonicWall SMA1000 Appliances Authentication… | `2026&#8209;12&#8209;28` |
+| [CVE&#8209;2026&#8209;139968](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | Six Apart — Movable Type | Six Apart Movable Type Code Injection Vulne… | `2026&#8209;12&#8209;28` |
 | [CVE&#8209;2026&#8209;156442](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) | Quantum — CatDV | Quantum CatDV Server Improper Neutralizatio… | `2026&#8209;12&#8209;23` |
 | [CVE&#8209;2026&#8209;156441](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) | Quantum — CatDV | Quantum CatDV Server Missing Authentication… | `2026&#8209;12&#8209;23` |
-| [CVE&#8209;2026&#8209;144980](https://nvd.nist.gov/vuln/detail/CVE-2026-144980) | Six Apart — Movable Type | Six Apart Movable Type Observable Discrepan… | `2026&#8209;12&#8209;23` |
-| [CVE&#8209;2026&#8209;125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | Six Apart — Movable Type | Six Apart Movable Type OS Command Injection… | `2026&#8209;12&#8209;23` |
-| [CVE&#8209;2026&#8209;145459](https://nvd.nist.gov/vuln/detail/CVE-2026-145459) | Apple — iOS and iPadOS | Apple iOS and iPadOS SQL Injection Vulnerab… | `2026&#8209;12&#8209;22` |
 
 **Latest CISA Advisories / Últimos Alertas:**
+- [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 - [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 - [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 - [CISA Adds 10 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
-- [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
 <!-- THREAT-INTEL:END -->
 
 ---

@@ -1,6 +1,14 @@
 {
-  "updated_utc": "2026-12-31 03:14 UTC",
+  "updated_utc": "2026-12-31 20:17 UTC",
   "kev": [
+    {
+      "cve": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "date_added": "2026-12-31",
+      "due_date": "2027-01-03"
+    },
     {
       "cve": "CVE-2026-94182",
       "vendor": "PaperCut",
@@ -32,17 +40,14 @@
       "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
       "date_added": "2026-12-30",
       "due_date": "2027-01-13"
-    },
-    {
-      "cve": "CVE-2026-149566",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter",
-      "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
-      "date_added": "2026-12-30",
-      "due_date": "2027-01-02"
     }
   ],
   "advisories": [
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "pub_date": "Thu, 31 Dec 26 12:00:00 +0000"
+    },
     {
       "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
@@ -57,11 +62,6 @@
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "pub_date": "Mon, 28 Dec 26 12:00:00 +0000"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "pub_date": "Wed, 23 Dec 26 12:00:00 +0000"
     }
   ]
 }

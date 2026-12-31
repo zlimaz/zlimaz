@@ -93,21 +93,21 @@
 > 🇧🇷 *Monitor diário automatizado via GitHub Actions que consulta falhas ativamente exploradas (**CISA KEV**) e alertas oficiais de segurança.*
 
 <!-- THREAT-INTEL:START -->
-> 🕒 **Auto-synced / Atualizado em:** `2026-12-31 03:14 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
+> 🕒 **Auto-synced / Atualizado em:** `2026-12-31 20:17 UTC` · Source: [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) & [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 
 | CVE | Vendor / Product | Vulnerability | Added |
 | :--- | :--- | :--- | :---: |
+| [CVE&#8209;2026&#8209;160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) | Halo Service Solutions — Ha… | Halo Service Solutions HaloPSA Authenticati… | `2026&#8209;12&#8209;31` |
 | [CVE&#8209;2026&#8209;94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182) | PaperCut — PaperCut NG/MF | PaperCut NG/MF Weak Authentication Vulnerab… | `2026&#8209;12&#8209;30` |
 | [CVE&#8209;2026&#8209;160619](https://nvd.nist.gov/vuln/detail/CVE-2026-160619) | PaperCut — MF | PaperCut MF Deserialization of Untrusted Da… | `2026&#8209;12&#8209;30` |
 | [CVE&#8209;2026&#8209;160618](https://nvd.nist.gov/vuln/detail/CVE-2026-160618) | PaperCut — NG/MF | PaperCut MF External Control of File Name o… | `2026&#8209;12&#8209;30` |
 | [CVE&#8209;2026&#8209;160616](https://nvd.nist.gov/vuln/detail/CVE-2026-160616) | PaperCut — PaperCut NG/MF | PaperCut NG/MF Insufficient Granularity of… | `2026&#8209;12&#8209;30` |
-| [CVE&#8209;2026&#8209;149566](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) | Broadcom — VMware vCenter | Broadcom VMware vCenter OS Command Injectio… | `2026&#8209;12&#8209;30` |
 
 **Latest CISA Advisories / Últimos Alertas:**
+- [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)
 - [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 - [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
-- [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 <!-- THREAT-INTEL:END -->
 
 ---
